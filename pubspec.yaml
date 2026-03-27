@@ -1,0 +1,23 @@
+name: el_mazraa_app
+description: "Gestion d'archives – Flutter Android"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1  
+  sqflite: any
+  path: any
+  barcode_widget: any
+  mobile_scanner: any
+  printing: ^5.10.0
+  pdf: ^3.11.0
+  
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/el_mazraa_logo.jpg
